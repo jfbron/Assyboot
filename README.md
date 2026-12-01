@@ -10,7 +10,7 @@ New features in this Bootloader:
 - Uses a Smart Write,meaning it compares the data send with the data already in Flas/EEprom,
   and skips the write when identical, preserving Flash and EEprom, The total no of Writes is Limited.
   This also speeds-up programming, especcially whan only minor changes are made in a program.
-- All paramaters (ID Butes, Fuses and Lock Byte are read from the actual chip, so the same bootloader
+- All paramaters (ID Bytes, Fuses and Lock Byte are read from the actual chip, so the same bootloader
   installed on a AT328, 328P or 328PB will always report the actual value, not a fixed value in the Code.
 - The Bootloader also has a User Entry. This allowes the user read and Write in both Flash and EEprom
   This is a unique feature, normally the User cannot Write to Flash from a user program,
